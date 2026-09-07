@@ -3,6 +3,6 @@
 Aqui va el contexto
 
 ## Integrantes
-| Codgio | Nombre | Rol |
-|--------|--------|--------|
-|2220242044|Juan Garzon|Full-Stack Developer|
+| Codgio | Nombre | Rol | Tareas |
+|--------|--------|--------|--------|
+|2220242044|Juan Garzon|Full-Stack Developer|Desarrollo de la appweb|
