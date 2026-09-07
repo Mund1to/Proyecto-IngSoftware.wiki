@@ -1,6 +1,6 @@
-# Taller Diagramas de Clases
+# Nombre del pro
 ## Contexto
-Aqui va el contexto
+Desarrollo de una appweb tipo linkdln priorizando a los Est de la unibague
 
 ## Integrantes
 | Codgio | Nombre | Rol | Tareas |
