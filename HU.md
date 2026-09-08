@@ -7,5 +7,6 @@
 |HU005|Detalle de oferta|Como estudiante, quiero ver el detalle completo de una oferta de práctica, para decidir si cumplo los requisitos antes de postularme.|
 |HU006|Postulación a oferta|Como estudiante, quiero enviar una solicitud de postulación a una oferta de mi interés, para participar en el proceso de selección de la empresa.|
 |HU007|Seguimiento de postulaciones|Como estudiante, quiero consultar el estado formal de mis postulaciones, para tener la misma trazabilidad que ofrecen plataformas como SofíaPlus.|
-|HU008|Registro de perfil empresarial|Como empresa, quiero registrar el perfil corporativo de mi organización, para publicar ofertas con información institucional verificable.|
-|HU009|Gestión de ofertas y postulantes|Como empresa, quiero editar y cerrar mis ofertas de práctica, y revisar/decidir sobre los estudiantes postulados, para seleccionar al practicante adecuado.|
+|HU008|Notificaciones de cambio de estado|Como estudiante, quiero recibir una notificación cada vez que cambie el estado de una de mis postulaciones, para enterarme de inmediato sin tener que revisar la plataforma constantemente.|
+|HU009|Registro de perfil empresarial|Como empresa, quiero registrar el perfil corporativo de mi organización, para publicar ofertas con información institucional verificable.|
+|HU010|Gestión de ofertas y postulantes|Como empresa, quiero editar y cerrar mis ofertas de práctica, y revisar/decidir sobre los estudiantes postulados, para seleccionar al practicante adecuado.|
