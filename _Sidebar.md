@@ -6,3 +6,7 @@
 - [User flow](UF)
 - [Diagrama de clases](DC)
 - [Diagrama de secuencia](DS)
+# MockUps
+- [MockUps](MU)
+# Tecnologias que se utilizaran
+- [Tecnologias](TG)
