@@ -20,5 +20,4 @@
 ## 4. Herramientas de Desarrollo
 
 - **Git + GitHub (plan gratuito):** Permite colaborar en el proyecto y mantener el historial de cambios y la documentación (wiki de historias de usuario y requerimientos) sin ningún costo.
-- **Postman (versión gratuita):** Permite verificar que las funciones de publicación de ofertas y envío de postulaciones funcionen correctamente antes de integrarlas al frontend.
 - **Visual Studio Code:** No requiere licencias de pago y facilita la escritura, depuración y mantenimiento del código.
