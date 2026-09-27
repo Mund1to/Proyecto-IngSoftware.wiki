@@ -1,2 +1,1 @@
-<img width="771" height="815" alt="image" src="https://github.com/user-attachments/assets/46463e9b-36d3-44b7-8ba1-3a8e4ef4e9e8" />
-<img width="5363" height="8192" alt="Empresa Postulaciones-2026-09-27-205520" src="https://github.com/user-attachments/assets/a0894ab4-5722-4061-884e-85aa8680de26" />
+<img width="610" height="827" alt="Captura de pantalla 2026-09-27 155828" src="https://github.com/user-attachments/assets/a47e6bda-a8dc-4f1f-bc8d-b677be5824f6" />
