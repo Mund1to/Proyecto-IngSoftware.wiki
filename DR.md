@@ -1,1 +1,1 @@
-<img width="3431" height="8192" alt="USUARIO Management Pipeline-2026-09-27-204856" src="https://github.com/user-attachments/assets/fecd5a2c-f04d-4208-bbec-d814337a3490" />
+[USUARIO Management Pipeline-2026-09-27-205042.pdf](https://github.com/user-attachments/files/32710918/USUARIO.Management.Pipeline-2026-09-27-205042.pdf)
