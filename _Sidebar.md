@@ -11,3 +11,5 @@
 - [MockUps](MU)
 # Tecnologias que se utilizaran
 - [Tecnologias](TG)
+# Gestión de riesgos de software
+- [Riegos SIPU](RS)
