@@ -21,3 +21,18 @@
 
 - **Git + GitHub (plan gratuito):** Permite colaborar en el proyecto y mantener el historial de cambios y la documentación (wiki de historias de usuario y requerimientos) sin ningún costo.
 - **Visual Studio Code:** No requiere licencias de pago y facilita la escritura, depuración y mantenimiento del código.
+
+## 5. Stack final implementado
+
+| Capa | Tecnología |
+| --- | --- |
+| Frontend | React 18, TypeScript, Vite y Tailwind CSS 4 |
+| Backend | Node.js 20 y Express 5 (monolito modular) |
+| Base de datos | PostgreSQL, con el cliente `pg` y migraciones SQL propias |
+| Autenticación | JWT (`jsonwebtoken`) y contraseñas con `bcrypt` |
+| Correo | Resend |
+| Pruebas | `node:test` + supertest (API), Vitest + Testing Library (frontend) |
+| Integración continua | GitHub Actions |
+| Despliegue | Vercel (frontend) y Render (API y PostgreSQL) |
+
+La organización del código se explica en [Arquitectura](AR).
